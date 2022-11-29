@@ -54,9 +54,9 @@
   ],
   "license": "MIT",
   "scripts": {
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "develop": "gatsby develop -p 3000",
-    "start": "npm run develop",
+    "start": "node init && npm run develop",
     "format": "prettier --write \"src/**/*.js\"",
     "test": "echo \"Write tests! -> https://gatsby.app/unit-testing\""
   },
